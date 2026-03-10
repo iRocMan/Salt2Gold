@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salt to Gold: Alchemy Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Salt to Gold</h1>
+            <div id="timer">Time Remaining: <span id="time-display">60:00</span></div>
+        </header>
+
+        <main>
+            <section id="crafting-area">
+                <h2>Transmutation Circle</h2>
+                <div id="drop-zone" class="circle">
+                    <!-- Items dropped here for combining -->
+                    <div class="placeholder">Drop items here</div>
+                </div>
+                <button id="craft-btn">Transmute</button>
+                <div id="message-log"></div>
+            </section>
+
+            <aside id="inventory">
+                <h2>Inventory</h2>
+                <div id="inventory-grid">
+                    <!-- Items go here -->
+                </div>
+            </aside>
+        </main>
+    </div>
+    <div id="tutorial-modal">
+        <div class="book-open">
+            <button class="close-book-btn" id="close-tutorial">&times;</button>
+            <button class="book-nav" id="book-prev" style="left: 10px;">&laquo; Prev</button>
+            <button class="book-nav" id="book-next"
+                style="right: 15px; top: 50%; transform: translateY(-50%); position: absolute;">Next &raquo;</button>
+
+            <div class="book-page left-page">
+                <!-- Dynamic Content -->
+            </div>
+            <div class="book-page right-page">
+                <!-- Dynamic Content -->
+            </div>
+        </div>
+    </div>
+    <script src="src/data/items.js"></script>
+    <script src="src/data/recipes.js"></script>
+    <script src="src/main.js"></script>
+</body>
+
+</html>
